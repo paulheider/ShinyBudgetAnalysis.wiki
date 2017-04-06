@@ -8,3 +8,12 @@ When you export your expenses, make sure to manually click both radio buttons fo
 
 Screenshots
 -----------
+
+Per Month Account Overview:
+![sample_tab_avg_expenses](https://cloud.githubusercontent.com/assets/5000747/24762520/a530d378-1abc-11e7-85cd-12749551212c.png)
+
+Plotting Per Month Expenses:
+![sample_tab_plot_all](https://cloud.githubusercontent.com/assets/5000747/24762521/a533cd80-1abc-11e7-9ef1-3a53ce9952ec.png)
+
+Enumerating All Expenses in a Table:
+![sample_tab_expenses_table](https://cloud.githubusercontent.com/assets/5000747/24762519/a52ed8c0-1abc-11e7-9ce9-95528dbfccca.png)
